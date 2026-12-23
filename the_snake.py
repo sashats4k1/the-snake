@@ -149,7 +149,7 @@ def handle_keys(snake):
 def main():
     """Запускает игровой цикл."""
     pygame.init()
-    pygame.display.set_caption("Змейка")
+    pygame.display.set_caption('Змейка')
 
     snake = Snake()
     apple = Apple(snake.positions)
@@ -185,5 +185,5 @@ def main():
         clock.tick(FPS)
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()
